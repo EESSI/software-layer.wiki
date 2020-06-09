@@ -1,3 +1,5 @@
+* attending: Alan, Caspar, Kenneth
+
 ### EasyBuild configuration
 
 * installation dir names == EasyBuildMNS
