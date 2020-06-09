@@ -1,3 +1,4 @@
+* Tue June 9th 2020, 1pm-3pm CEST
 * attending: Alan, Caspar, Kenneth
 
 ### EasyBuild configuration
