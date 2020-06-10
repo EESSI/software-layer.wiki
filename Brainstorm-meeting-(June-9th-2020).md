@@ -148,7 +148,7 @@ cvmfs/x86_64/intel/haswell.yaml  # list of easyconfig filenames to install for t
     * included examples
   * Python
   * TensorFlow CPU/GPU
-    * PRACE benchmarks
+    * PRACE benchmarks (see https://repository.prace-ri.eu/git/UEABS/ueabs#tensorflow)
   * bioinformatics pipeline
     * something COVID related?
     * phylogentic trees
