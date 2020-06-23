@@ -32,6 +32,7 @@
 * CPU/GPU
 * can use input sets that Victor Holanda (CSCS, @victorusu) has put together
 * or:
+  * https://www.mpibpc.mpg.de/grubmueller/bench
   * ftp://ftp.gromacs.org/pub/benchmarks (from 2015)
   * https://www.nvidia.com/en-sg/data-center/gpu-accelerated-applications/gromacs/ (GROMACS 5.1)
 
