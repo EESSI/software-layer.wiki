@@ -1,12 +1,15 @@
 ### Client system architectures
 
-* ivybridge (SURF, VUB)
-* haswell (UGent, SURF)
-* skylake_avx512 (Xeon Gold; SURF, UGent)
-* ivybridge-kepler (SURF, VUB)
-* cascadelake-volta (UGent)
-* ivybridge-nvidia
-  * fat GPU builds that can be tested on various GPU systems (anything newer than ivybridge)
+* CPU-only
+  * ivybridge (SURF, VUB)
+  * haswell (UGent, SURF)
+  * skylake_avx512 (Xeon Gold; SURF, UGent)
+  * rome (JSC, soon UGent)
+* CPU + GPU
+  * ivybridge-kepler (SURF, VUB)
+  * cascadelake-volta (UGent)
+  * ivybridge-nvidia
+    * fat GPU builds that can be tested on various GPU systems (anything newer than ivybridge)
 
 ### Client OS
 
