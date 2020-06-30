@@ -23,6 +23,8 @@
 * use tutorial inputs included in installation?
 * inputs are different across different OpenFOAM versions!
 * contact Mark Olesen (via Kenneth)?
+* compare performance with official pre-compiled binaries
+  * https://develop.openfoam.com/Development/openfoam/-/wikis/precompiled
 
 #### TensorFlow
 
