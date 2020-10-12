@@ -6,6 +6,8 @@
 * Maxim Masterov (SURF)
 * Alan O'Cais (JSC)
 * Caspar van Leeuwen (SURF)
+* Peter Stol (VU)
+* Bob Dröge (RUG)
 
 ## Notes
 
