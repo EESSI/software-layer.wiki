@@ -26,3 +26,15 @@
 - sites could (eventually) choose to run the performance tests with just logging enabled (not compare with reference numbers)
   - maybe some sets of performance references could be included with the EESSI tests, and comparison could be made when a site runs the tests
 - upcoming changes in ReFrame with "test libraries" will make it a lot more simple to separate test implementation and site-specific details (tweaks for specific tests, performance reference data, etc.)
+- how "large" should tests be?
+  - different sizes; CSCS only does small vs large
+  - small tests usually are also used as correctness
+  - max. runtime for tests should probably be in the order of minutes
+- for now, we'll work in the `tests` subdirectory of the [software-layer]() repo
+  - CI could be done in GitHub Actions (mickey mouse tests), but also on `generoso` (VM cluster @ CSCS) for larger tests
+- tests could also be run through the EESSI pilot client container we have
+  - that's important w.r.t. allowing sites that don't have CernVM-FS installed native to also run tests...
+  - cfr. Alan's experiments with GROMACS in EESSI at JUWELS
+  - this does require two different tests:
+    - one native variant which prepares the environment by loading modules from EESSI
+    - one container variant which includes "`module load`" commands in the tests to run
